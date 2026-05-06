@@ -1,0 +1,17 @@
+{% extends 'food/base.html' %}
+
+{% block content %}   
+
+    <div class="card mx-auto mt-5" style="width: 25rem;">
+    <img class="card-img-top" src=" {{ item.food_image }}">
+    <div class="card-body">
+        <p class="card-text">{{ item.food_name }}</p>
+        <p class="card-text">{{ item.food_desc }}</p>
+        <div style="justify-content: space-between; display: flex;">
+            <div>Price: ${{ item.food_price }}</div>
+            <div>Added By: {{ item.user.username | title }}</div>
+        </div>
+    </div>
+    </div>
+
+{% endblock content %}
